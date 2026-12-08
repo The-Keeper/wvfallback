@@ -29,6 +29,10 @@ go.work.sum
 # env file
 .env
 
+# Example binaries
+/examples/echo/echo
+/examples/datastar/datastar
+
 # Editor/IDE
 # .idea/
 # .vscode/
